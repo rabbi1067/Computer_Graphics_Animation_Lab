@@ -1,0 +1,3 @@
+﻿  OpenGL1.cpp
+LINK : warning LNK4098: defaultlib 'MSVCRT' conflicts with use of other libs; use /NODEFAULTLIB:library
+  OpenGL1.vcxproj -> C:\Users\User\source\repos\Lab Assignment II\Debug\OpenGL1.exe
